@@ -1,0 +1,12 @@
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+.parent{
+    background: linear-gradient(135deg, #B3E5FF, #D7F3FF);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
